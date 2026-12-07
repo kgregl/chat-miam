@@ -26,3 +26,9 @@ Copier l'icône : `cp -r resources/android/res/. android/app/src/main/res/` (sou
 Stack : Capacitor 8 + HTML/JS, ZXing, API Open Food Facts.
 
 > Repères généraux, ne remplace pas l'avis d'un vétérinaire. Urgence : CNITV Lyon 04 78 87 10 40 · CAPAE-Ouest 02 40 68 77 40.
+
+## Droits
+© 2026 Greg ([@kgregl](https://github.com/kgregl)). Tous droits réservés.
+Le code est visible publiquement, mais il ne peut pas être copié, modifié ni redistribué sans autorisation écrite.
+
+Données tierces, sous leurs propres licences : Open Food Facts et Open Pet Food Facts (ODbL), RappelConso (Licence Ouverte), identification des plantes par l'API Pl@ntNet.
