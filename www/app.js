@@ -4,6 +4,9 @@ const LABEL = {ok:"OK", moderation:"À LIMITER", interdit:"INTERDIT", inconnu:"I
 const RANK = {ok:0, moderation:1, interdit:2};
 const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/œ/g,"oe").trim();
 const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+/* Lien « Soutenir le projet » (Ko-fi…). Laisser vide pour cacher le bouton. */
+const SUPPORT_URL = "";
+if (SUPPORT_URL) { $("supportLink").href = SUPPORT_URL; $("supportBox").classList.remove("hidden"); }
 const store = { get(k){ try{return localStorage.getItem(k)}catch(e){return null} }, set(k,v){ try{localStorage.setItem(k,v)}catch(e){} } };
 
 /* ---------- Onglets ---------- */
